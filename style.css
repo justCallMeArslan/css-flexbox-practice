@@ -1,0 +1,10 @@
+.flex-container {    
+    display: flex;
+}
+
+.flex-container div {
+    background-color: pink;          
+    border: 5px solid black;
+    height: 100px;
+    flex: 1;
+}
