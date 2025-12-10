@@ -6,13 +6,14 @@
 .biggerFlexContainer .flex-container {
     background-color: blue;
     border: 7px solid gray;
-    height: 130px;
-    padding: 10px;
+    height: 140px;
     flex: 1;
 }
 
 .flex-container {    
     display: flex;
+    justify-content: space-evenly;
+    align-items: center;
 }
 
 .flex-container div {
@@ -20,17 +21,60 @@
     border: 5px solid black;
     height: 100px;
     flex: 0.32;
-    margin: auto;
+
 }
 
 .secondBox {
     display: flex;
+    justify-content: center;
+    align-items: center;
 }
 
 .secondBox div {
     background-color: rgb(244, 244, 56);
     border: 5px solid salmon;
     height: 80px;
-    margin: auto;
     flex: 1;
+}
+
+
+.thirdBiggerFlexContainer{
+    display: flex;
+}
+
+.thirdBiggerFlexContainer .flex-containerBottom{
+    background-color: rgb(213, 82, 82);
+    border: 7px solid rgb(218, 180, 248);
+    height: 140px;
+    flex:1;
+}
+
+.flex-containerBottom {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+
+.flex-containerBottom div {
+    height: 100px;
+    flex: 0.31;
+}
+
+.middleFlexContainer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.middleFlexContainer div {
+    background-color: aqua;
+    border: 5px solid blue;
+    flex: 0.47;
+}
+
+.leftFlexContainer,
+.rightFlexContainer {
+    border: 5px solid red;
+    background-color: antiquewhite;
 }
