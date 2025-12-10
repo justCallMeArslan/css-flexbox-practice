@@ -1,3 +1,16 @@
+
+.biggerFlexContainer {
+    display: flex;
+}
+
+.biggerFlexContainer .flex-container {
+    background-color: blue;
+    border: 7px solid gray;
+    height: 130px;
+    padding: 10px;
+    flex: 1;
+}
+
 .flex-container {    
     display: flex;
 }
@@ -6,5 +19,18 @@
     background-color: pink;          
     border: 5px solid black;
     height: 100px;
+    flex: 0.32;
+    margin: auto;
+}
+
+.secondBox {
+    display: flex;
+}
+
+.secondBox div {
+    background-color: rgb(244, 244, 56);
+    border: 5px solid salmon;
+    height: 80px;
+    margin: auto;
     flex: 1;
 }

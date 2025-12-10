@@ -1,19 +1,26 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Flexbox Curriculum</title>
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-    <div class="flex-container">                         <!--flex container-->
-        <div class="firstBox"></div>                     <!--flex item-->
-        <div class="secondBox"></div>                    <!--flex item-->
-        <div class="thirdBox"></div>                     <!--flex item-->
-        <div class="fourthBox"></div>                    <!--flex item-->
+    <div class="biggerFlexContainer">
+        <div class="flex-container"> <!--flex container - any contatiner with display:flex CSS property-->
+            <div class="firstBox"></div> <!--flex item - any item nested in flex container-->
+            <div class="secondBox"> <!--flex items can become flex container and nest flex items-->
+                <div class="nestedBoxOne"></div>
+                <div class="nestedBoxtwo"></div>
+            </div>
+            <div class="thirdBox"></div> <!--flex item - any item nested in flex container-->
+        </div>
     </div>
 
 
 </body>
+
 </html>
